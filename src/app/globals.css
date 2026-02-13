@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --app-bg: #0f0f17;
+  --sidebar: #13131d;
+  --panel: #14141e;
+  --panel-2: #1a1a28;
+  --border: #2a2a3a;
+  --text-primary: #ffffff;
+  --text-secondary: #9ca3af;
+  --text-muted: #6b7280;
+  --accent: #6366f1;
+  --accent-soft: rgba(99, 102, 241, 0.2);
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --error: #ef4444;
+  --ada-color: #8b5cf6;
+  --spock-color: #3b82f6;
+  --scotty-color: #f59e0b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: radial-gradient(1200px circle at 15% 15%, rgba(184, 68, 145, 0.6), transparent 55%),
+    radial-gradient(900px circle at 85% 0%, rgba(131, 50, 189, 0.7), transparent 50%),
+    radial-gradient(800px circle at 80% 80%, rgba(218, 96, 56, 0.65), transparent 55%),
+    #0b0b12;
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}
+
+.bg-app-gradient {
+  background: radial-gradient(1200px circle at 15% 15%, rgba(184, 68, 145, 0.35), transparent 55%),
+    radial-gradient(900px circle at 85% 0%, rgba(131, 50, 189, 0.4), transparent 50%),
+    radial-gradient(800px circle at 80% 80%, rgba(218, 96, 56, 0.4), transparent 55%),
+    #0b0b12;
+}
+
+.editor-grid {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 100% 24px;
+  background-position: 0 2px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #12121c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2a3a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3a3a4a;
+}
+
+.prose-editor {
+  font-family: "JetBrains Mono", "SF Mono", monospace;
+  line-height: 1.6;
+}
+
+.prose-editor:focus {
+  outline: none;
+}
+
+.sidebar-item {
+  transition: all 0.2s ease;
+}
+
+.sidebar-item:hover {
+  transform: translateX(4px);
+}
+
+.agent-card {
+  transition: all 0.3s ease;
+}
+
+.agent-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+
+.skill-badge {
+  transition: all 0.2s ease;
+}
+
+.skill-badge:hover {
+  transform: scale(1.05);
+}
+
+.tab-active {
+  border-bottom: 2px solid var(--accent);
+  color: var(--accent);
+}
+
+.glow-ada {
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.3);
+}
+
+.glow-spock {
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+}
+
+.glow-scotty {
+  box-shadow: 0 0 20px rgba(245, 158, 11, 0.3);
+}
